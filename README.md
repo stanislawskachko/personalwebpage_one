@@ -1,6 +1,6 @@
 # personalwebpage_one
 
-Personal web page of Stanislav Skachko: a professional bio with experience and projects, a map of project locations, education, skills, languages, social links and a contact form.
+Personal web page of Stanislav Skachko: a professional bio with experience and projects, a map of project locations, education, skills, languages, social links and an email link.
 
 ## Files
 
